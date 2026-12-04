@@ -5,3 +5,5 @@ Es un juego de plataformas 2D, eres una farera que debe reactivar los faros de u
 
 Niveles:
 Esta dividido en diferentes niveles donde deberás resolver puzles relacionados con la luz, superar obstáculos, evitar a los mounstruos de la niebla y reactivar los faros.
+
+Nivel 3: El faro, donde la farera debe reactivar el faro y superar las criaturas de la niebla.
