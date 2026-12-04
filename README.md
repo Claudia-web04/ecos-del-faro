@@ -8,4 +8,3 @@ Esta dividido en diferentes niveles donde deberás resolver puzles relacionados 
 
 Nivel 3: El faro, donde la farera debe reactivar el faro y superar las criaturas de la niebla.
 
-Nivel 2 - El acantilado (Tayyab): Escalar el acantilado evitando criaturas de la niebla
